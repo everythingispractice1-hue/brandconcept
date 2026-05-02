@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRAND CONCEPT — 吉川貴仁</title>
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --surface: #111111;
+      --border: #222222;
+      --text: #d4d0c8;
+      --muted: #555555;
+      --accent: #8a7a6a;
+      --white: #ece8e0;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Courier New', 'MS Gothic', monospace;
+      font-size: 14px;
+      line-height: 1.8;
+      padding: 60px 40px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 40px;
+      margin-bottom: 60px;
+    }
+
+    .header-label {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .core-phrase {
+      font-size: 28px;
+      color: var(--white);
+      letter-spacing: 0.05em;
+      line-height: 1.4;
+      margin-bottom: 16px;
+    }
+
+    .sub-phrase {
+      font-size: 13px;
+      color: var(--accent);
+      letter-spacing: 0.15em;
+    }
+
+    .section {
+      margin-bottom: 60px;
+    }
+
+    .section-label {
+      font-size: 10px;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 24px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-number {
+      color: var(--accent);
+      margin-right: 12px;
+    }
+
+    p {
+      color: var(--text);
+      margin-bottom: 16px;
+      max-width: 680px;
+    }
+
+    .highlight {
+      color: var(--white);
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 24px;
+      border-left: 2px solid var(--accent);
+      background: var(--surface);
+      margin: 24px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin: 24px 0;
+    }
+
+    .grid-item {
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .grid-label {
+      font-size: 10px;
+      letter-spacing: 0.3em;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .grid-content {
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .table-section {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+    }
+
+    .table-section td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .table-section td:first-child {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      white-space: nowrap;
+      width: 180px;
+    }
+
+    .ref-list {
+      list-style: none;
+      margin: 12px 0;
+    }
+
+    .ref-list li {
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    .ref-list li:last-child { border-bottom: none; }
+
+    .ref-category {
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+
+    .axis-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: var(--border);
+      margin: 24px 0;
+    }
+
+    .axis-cell {
+      background: var(--surface);
+      padding: 20px;
+    }
+
+    .axis-label {
+      font-size: 10px;
+      letter-spacing: 0.3em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .axis-content {
+      color: var(--white);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .axis-sub {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 6px;
+    }
+
+    .next-line {
+      padding: 20px;
+      border: 1px solid var(--accent);
+      margin-top: 8px;
+    }
+
+    .footer {
+      margin-top: 80px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-label">Brand Concept Document — 2026.05.01</div>
+    <div class="core-phrase">形のないものに、<br>皮膚を与える。</div>
+    <div class="sub-phrase">静かな圧。</div>
+  </div>
+
+
+  <!-- 01 ORIGIN -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">01</span>原点</div>
+
+    <p>
+      兵庫県姫路市・播磨。日本で最も深いレザーの土地で生まれた。
+      父はタンナー——動物の生皮を、人間が纏える素材に変換する職人。
+      幼少期から革の匂いの中で育ち、素材への愛着は理屈ではなく身体に刻まれている。
+    </p>
+
+    <p>
+      服飾専門学校で3年間学び、レザージャケット・バッグ・オーダーメイドの縫製技術を積んだ。
+      その後、デジタルの世界へ。Photoshop・Illustrator・Blender・動画編集・AI画像生成・Claude Codeを経て、
+      ゲーム開発にまで到達。
+    </p>
+
+    <div class="highlight">
+      父が動物の皮を人間が纏えるものに変換する。<br>
+      自分はデジタルの想像を人間が纏えるものに変換する。<br>
+      <strong>同じ行為を、一世代ズラして繰り返している。</strong>
+    </div>
+  </div>
+
+
+  <!-- 02 CORE CONCEPT -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">02</span>コアコンセプト</div>
+
+    <div class="axis-grid">
+      <div class="axis-cell">
+        <div class="axis-label">まだない形</div>
+        <div class="axis-content">幻獣・架空の生き物</div>
+        <div class="axis-sub">デジタルで召喚し、革で現実に引き出す</div>
+      </div>
+      <div class="axis-cell">
+        <div class="axis-label">もうない形</div>
+        <div class="axis-content">廃棄される命の記録</div>
+        <div class="axis-sub">失われるはずのものに次の形を与える</div>
+      </div>
+      <div class="axis-cell">
+        <div class="axis-label">内側にある形</div>
+        <div class="axis-content">纏う人の内なる獣</div>
+        <div class="axis-sub">弱さごと格式に変える</div>
+      </div>
+      <div class="axis-cell">
+        <div class="axis-label">素材</div>
+        <div class="axis-content">革（レザー）</div>
+        <div class="axis-sub">人類が最初に纏ったウェアラブル。父の手から来るもの</div>
+      </div>
+    </div>
+
+    <p>
+      幻獣コンセプトの本質：架空の生き物の革を作るのではない。
+      <strong>纏う人の内側に住んでいる獣に、皮膚を与える。</strong>
+      デジタルで存在しない生き物を設計し、そのテクスチャー・染め・加工を実際の革に落とす。
+      AIで無限に生み出せる。むら染め・青みがかったグレー・赤みがかったグレーはすでにある技術。
+    </p>
+
+    <p>
+      幻獣とは、言葉にできない内なる感情・まだ形になっていない自己・内側に住んでいる何かのことだ。
+      革はもともと動物の内側にあったものが外側に変わった素材。それを人間が纏うとき、人間の内側にあるものも外に出てくる。
+    </p>
+  </div>
+
+
+  <!-- 03 AESTHETIC -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">03</span>美学</div>
+
+    <div class="grid">
+      <div class="grid-item">
+        <div class="grid-label">ある</div>
+        <div class="grid-content">
+          静けさ<br>
+          力強さ・密度<br>
+          荒削り・大胆さ<br>
+          神話的・寓話的<br>
+          内側に向かう深さ<br>
+          派手ではないが圧がある
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="grid-label">ない</div>
+        <div class="grid-content">
+          騒がしさ・説明過多<br>
+          繊細さ・甘さ<br>
+          ロゴ・ブランド信仰<br>
+          流行への追従<br>
+          外側に向かう派手さ<br>
+          等身大のリアリズム
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight">
+      ファッションは自信のなさを補うものだ。<br>
+      マイナスを埋めて、さらに伸ばす。<br>
+      <strong>弱さを隠すのではなく、弱さごと格式に変える。</strong>
+    </div>
+  </div>
+
+
+  <!-- 04 REFERENCES -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">04</span>参照世界観</div>
+
+    <p style="color: var(--muted); font-size: 12px; margin-bottom: 20px;">
+      共通するもの：「外側には見えない内側の何かが、ある瞬間に形を持って出てくる」物語。
+    </p>
+
+    <div class="grid">
+      <div>
+        <div class="ref-category">映画</div>
+        <ul class="ref-list">
+          <li>タルコフスキー — ノスタルジア</li>
+          <li>ホドロフスキー — エルトポ、ホーリーマウンテン</li>
+          <li>北野武 — ソナチネ</li>
+          <li>黒澤明 — 夢</li>
+          <li>ヴィンセントギャロ — バッファロー66</li>
+          <li>押井守 — 攻殻機動隊</li>
+          <li>岩井俊二 — スワロウテイル</li>
+          <li>ジム・ジャームッシュ — ナイトオンザプラネット</li>
+        </ul>
+
+        <div class="ref-category">音楽</div>
+        <ul class="ref-list">
+          <li>YMO</li>
+          <li>Brian Eno</li>
+          <li>Sunset Rollercoaster</li>
+          <li>中東系・実験的な音楽</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="ref-category">ブランド</div>
+        <ul class="ref-list">
+          <li>Carol Christian Poell</li>
+          <li>Boris Bidjan Saberi</li>
+          <li>Marc le Bihan</li>
+          <li>Alexander McQueen</li>
+          <li>AITOR THROUP</li>
+          <li>→ 時代に左右されない アルチザン</li>
+        </ul>
+
+        <div class="ref-category">アニメ・小説</div>
+        <ul class="ref-list">
+          <li>家庭教師ヒットマンリボーン</li>
+          <li>ジョジョの奇妙な冒険（スタンド＝内なる自己の具現化）</li>
+          <li>三島由紀夫 — 金閣寺</li>
+          <li>村上龍 — コインロッカーベイビーズ</li>
+          <li>村上春樹 — 海辺のカフカ</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 05 TARGET -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">05</span>届ける相手</div>
+
+    <div class="highlight">
+      世の中の表面に違和感を持ち、本質を探し続けている人。<br>
+      まだ自分の内側にある強さを、うまく外に出せていない人。<br>
+      <strong>表面が深さより報われる世界に、静かに怒っている人。</strong>
+    </div>
+
+    <table class="table-section">
+      <tr>
+        <td>来てほしい人</td>
+        <td>なぜこれか、を自分で説明できる人。ロゴや流行で選ばない人。弱さと強さが同じものだと知っている人。</td>
+      </tr>
+      <tr>
+        <td>来てほしくない人</td>
+        <td>表面だけで判断する人。ロゴのために買う人。</td>
+      </tr>
+      <tr>
+        <td>届けたい体験</td>
+        <td>手に入れる前から展示会で没入する → やっと手に入れる → 纏ったとき自分の内側の何かが召喚される</td>
+      </tr>
+    </table>
+  </div>
+
+
+  <!-- 06 PIPELINE -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">06</span>唯一のパイプライン</div>
+
+    <p style="color: var(--muted); font-size: 12px;">素材の発明から製品まで、一つの家族で完結する。これをできるブランドは世界にほとんどない。</p>
+
+    <div class="highlight" style="font-size: 16px; line-height: 2;">
+      息子が存在しない生き物を設計する。<br>
+      父がその皮膚を仕上げで作る。<br>
+      それを纏った人の内側にいる獣が、初めて外に出る。
+    </div>
+
+    <div class="axis-grid" style="margin-top: 24px;">
+      <div class="axis-cell">
+        <div class="axis-label">Step 1 — 息子</div>
+        <div class="axis-content">画像生成・blenderで幻獣を設計</div>
+        <div class="axis-sub">存在しない生き物のテクスチャー・色・質感を定義する</div>
+      </div>
+      <div class="axis-cell">
+        <div class="axis-label">Step 2 — 父</div>
+        <div class="axis-content">仕上げでその皮膚を作る</div>
+        <div class="axis-sub">色・染め・表面処理を自由に開発できる。新しい仕上げの共同開発へ</div>
+      </div>
+      <div class="axis-cell">
+        <div class="axis-label">Step 3 — 息子</div>
+        <div class="axis-content">纏えるものに縫製する</div>
+        <div class="axis-sub">服飾学校3年の技術。オーダーメイド実務</div>
+      </div>
+      <div class="axis-cell">
+        <div class="axis-label">長期目標</div>
+        <div class="axis-content">日常で纏える革を開発</div>
+        <div class="axis-sub">父との共同で仕上げを進化させ「着用シーンを選ばない革」へ</div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 07 MISSION B -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">07</span>ブランドがこの世界にいる理由</div>
+
+    <div class="highlight">
+      革を、特別な日のものから、人間の2枚目の皮膚にする。<br>
+      <span style="color: var(--muted); font-size: 12px;">コットンやデニムが着用シーンを選ばないように。</span>
+    </div>
+
+    <p>
+      現在レザーが日常に来ない理由は二つ。物理的な硬さ・重さと、「特別な日のもの」という文化的なコード。
+      前者は父との仕上げ開発で変えられる。後者は幻獣コンセプトで——革を「ロックでもフォーマルでもない、
+      自分の内側から来た皮膚」として体験させることで——変えられる。
+    </p>
+
+    <table class="table-section">
+      <tr>
+        <td>フェーズ1</td>
+        <td>幻獣コンセプトで文化的コードを揺さぶる。革を神話的・個人的な素材として再定義する。</td>
+      </tr>
+      <tr>
+        <td>フェーズ2</td>
+        <td>父と新しい仕上げを開発。日常に纏える革を素材レベルから作る。</td>
+      </tr>
+      <tr>
+        <td>到達点</td>
+        <td>パジャマに革を着ることが自然になる世界。着用シーンが消える。</td>
+      </tr>
+    </table>
+  </div>
+
+
+  <!-- 08 STRUCTURE -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">08</span>強みの構造</div>
+
+    <p style="color: var(--muted); font-size: 12px;">タンナーの息子 × 服飾学校3年 × デジタルネイティブ。この組み合わせを同時に持つ人間はほぼいない。</p>
+
+    <table class="table-section">
+      <tr>
+        <td>素材</td>
+        <td>父のタンナーから原価仕入れ。仕上げの自由度が高く、色・テクスチャーを共同開発できる。</td>
+      </tr>
+      <tr>
+        <td>技術</td>
+        <td>縫製3年の実務。パターン・オーダーメイド・レザー加工。</td>
+      </tr>
+      <tr>
+        <td>デジタル</td>
+        <td>AI画像生成 × Blender × 動画編集。幻獣をデジタルで設計し実物に落とせる。</td>
+      </tr>
+      <tr>
+        <td>染め</td>
+        <td>むら染め・青みがかったグレー・赤みがかったグレー。すでに実績あり。</td>
+      </tr>
+      <tr>
+        <td>物語</td>
+        <td>説明しなくても、知った人間には伝わる起源がある。</td>
+      </tr>
+    </table>
+  </div>
+
+
+  <!-- 09 VISIONARY FRAMEWORK -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">09</span>三つの視点</div>
+
+    <p style="color: var(--muted); font-size: 12px;">Jobs・孫正義・Muskがこのブランドを見たとき、何を言うか。</p>
+
+    <div class="axis-grid">
+
+      <div class="axis-cell">
+        <div class="axis-label">Steve Jobs</div>
+        <div class="axis-content" style="font-size: 13px; line-height: 1.8;">
+          「一点だけ作れ。<br>コレクションじゃない。<br>その一点が全部を語る。」
+        </div>
+        <div class="axis-sub" style="margin-top: 12px;">
+          デザインとは何を削るかだ。<br>
+          幻獣も一体。製品も一点。説明なし。<br>
+          父のタンナー × AI設計 × タルコフスキーへの愛——<br>
+          この三点が交わる場所にしか作れないものを作れ。
+        </div>
+      </div>
+
+      <div class="axis-cell">
+        <div class="axis-label">孫正義</div>
+        <div class="axis-content" style="font-size: 13px; line-height: 1.8;">
+          「お前は革ブランドをやっていない。<br>新しいカテゴリーを作っている。<br>今すぐ先占しろ。」
+        </div>
+        <div class="axis-sub" style="margin-top: 12px;">
+          5年間誰も入ってこなければ、お前がその市場だ。<br>
+          このブランドは革製品を売っていない。<br>
+          <strong>個人の内側の世界を物質化するプラットフォームだ。</strong><br>
+          TAMは無限。製品は証明に過ぎない。
+        </div>
+      </div>
+
+      <div class="axis-cell">
+        <div class="axis-label">Elon Musk — ファーストプリンシプル</div>
+        <div class="axis-content" style="font-size: 13px; line-height: 1.8;">
+          「なぜ革は日常に来ないのか、<br>根本から問い直せ。」
+        </div>
+        <div class="axis-sub" style="margin-top: 12px;">
+          他の革ブランドの真似をするな。<br>
+          「革とは何か」まで分解して考えろ。<br>
+          なぜ硬いのか。なぜ高いのか。なぜ特別な日のものなのか。<br>
+          その前提を一つ崩した瞬間、誰も見たことのないものが生まれる。
+        </div>
+      </div>
+
+      <div class="axis-cell">
+        <div class="axis-label">Elon Musk — 垂直統合</div>
+        <div class="axis-content" style="font-size: 13px; line-height: 1.8;">
+          「お前の工場は父親だ。<br>それがモートになる。」
+        </div>
+        <div class="axis-sub" style="margin-top: 12px;">
+          テスラはカタログを使わなかった。<br>
+          部品を作る機械を、自分で作った。<br>
+          このブランドのカタログにない素材——<br>
+          それは父と共同開発する新しい仕上げだ。<br>
+          誰も複製できない。
+        </div>
+      </div>
+
+    </div>
+
+    <div class="highlight" style="margin-top: 24px;">
+      <strong>三人が共通して言っていること：</strong><br>
+      今すぐ動け。完成を待つな。<br>
+      最初の一点が、コンセプトより雄弁に語る。
+    </div>
+
+  </div>
+
+
+  <!-- 10 NEXT -->
+  <div class="section">
+    <div class="section-label"><span class="section-number">10</span>次の一手</div>
+
+    <p>コンセプトの言語化はここで止める。言葉にすると軽くなるのは、知性が物体に宿っているから。</p>
+    <p>作ったものがコンセプトの答えを教えてくれる。</p>
+
+    <div class="next-line">
+      最初の幻獣を一体、デジタルで設計する。<br>
+      そのテクスチャーを革に落とす。<br>
+      それだけが、今ここにないもの。
+    </div>
+  </div>
+
+
+  <div class="footer">
+    Compiled: 2026.05.01 &nbsp;/&nbsp; Updated: 2026.05.01 &nbsp;/&nbsp; 吉川貴仁 × Claude &nbsp;/&nbsp; C:\Users\freih\Desktop\ファッションブランド\CONCEPT.html
+  </div>
+
+</body>
+</html>
